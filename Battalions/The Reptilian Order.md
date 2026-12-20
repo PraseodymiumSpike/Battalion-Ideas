@@ -31,7 +31,7 @@ The Zealot may not use the abilities described in this section to Move or Captur
 This shows the paths a Zealot can take and the Spaces it Attacks on an empty Board with no Battlefield.
 <img width="944" height="955" alt="image" src="https://github.com/user-attachments/assets/f3bab6d0-9247-4ae9-8af4-5c2266265ff1" />
 ### Guard (G)
-The Guard Moves without Capturing an unlimited number of Spaces along Bishop Lines or Captures 1 Space along Queen Lines. Once per game, it may also swap places with a Friendly Titan as long as that Titan is on 1 of its Knight Squares.
+The Guard Moves without Capturing an unlimited number of Spaces along Bishop Lines or Captures 1 Space along Queen Lines. It may also swap places with a Friendly Titan as long as that Titan hasn't swapped places with it before, and that Titan is on 1 of its Knight Squares.
 <!--||||
 |-|-|-|
 |y|c|y|
